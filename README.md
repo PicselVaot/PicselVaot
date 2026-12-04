@@ -53,24 +53,15 @@
 
 ### Mes réseaux
 
-[![Bluesky - PicselVaot.fr](.github/assets/buttons/bluesky_button.png)](https://bsky.app/profile/picselvaot.fr)
 [![GitHub - PicselVaot](.github/assets/buttons/github_button.png)](https://github.com/PicselVaot)
 [![Instagram - picsel._](.github/assets/buttons/instagram_button.png)](https://www.instagram.com/picsel._/)
-[![Twitch - picsel__](.github/assets/buttons/twitch_button.png)](https://www.twitch.tv/picsel__)
-[![Youtube - @picsel_](.github/assets/buttons/youtube_button.png)](https://www.youtube.com/@picsel_)
-[![Twitter - _Picsel](.github/assets/buttons/twitter_button.png)](https://x.com/_Picsel)
 [![PicselVaot - Website](.github/assets/buttons/lassainora_button.png)](https://picselvaot.fr)
+[![SoundCloud - picsel_vaot](https://img.shields.io/badge/SoundCloud-picsel__vaot-FF5500?logo=soundcloud&logoColor=white)](https://soundcloud.com/picsel_vaot)
 
 ___
 
 ### Licences
 Unless otherwise stated, my projects are under the [GNU General Public License v3](https://raw.githubusercontent.com/PicselVaot/PicselVaot/refs/heads/main/.github/LICENSE).
-
----
-
-Do you want to support me?
-
-[![Static Badge](https://img.shields.io/badge/Paypal-PicselVaot-009CDE?labelColor=003087)](https://paypal.me/PicselVaot)
 
 ---
 
